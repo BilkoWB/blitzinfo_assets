@@ -1,7 +1,7 @@
 {
  "format": 3,
  "client": "lesta",
- "version": "26.12.1_1",
+ "version": "26.12.1_2",
  "game": "26.12.1.19_570024",
  "templates": "c21088abf2dd8ec2a8493bf342e3b8a2",
  "maps": [
@@ -19418,27 +19418,31 @@
      540
     ]
    },
-   "scene": "ec25296baef6dc2b1a784d61a79424b2",
-   "geom": "0fa34d0f7de8ab5e105e83a840f0eeed",
+   "scene": "cf001a1e3c3c52434b96293242890043",
+   "geom": "74015b6dd4bfe970f0ab478469f082ac",
    "hm": "64e6dd98c846e35a273824a0bc0c8aab",
    "flora": null,
    "gameplay": "95a4072b1020ff39fea4025f355a39d3",
    "inst": "af82baa76daf6b931682eb56e931bd46",
    "packs": [
-    "b2d4e6f419dea4e25eff9c5939664895"
+    "1f993527b816439549d001c344fd0207",
+    "4c3a18d3e731896160b4019bdfcf9a0b",
+    "64b8acbb7b3c622165d0a62a9641647f",
+    "6fb896c8e6fec4dd0be82c0e7da7d263",
+    "956d5ea72550af32376e882b5ebaac13"
    ],
-   "bytes": 16458343,
+   "bytes": 52342549,
    "caps": {
-    "color": 256,
-    "normal": 0,
-    "data": 0,
-    "light": 256,
-    "land": 1024,
-    "tile": 128,
-    "env": 64,
-    "other": 256
+    "color": 512,
+    "normal": 256,
+    "data": 256,
+    "light": 4096,
+    "land": 4096,
+    "tile": 512,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "3aab440c1942847e28c9b3e1327ced59"
+   "src": "011721363905c8e0637835d35c0bdb33"
   },
   "01_mars_mr": {
    "fp": "2488f4c5abadb59097357e05b7d52fbf",
@@ -19479,28 +19483,32 @@
      284.04
     ]
    },
-   "scene": "22859691d7bcc1cc3547540bdb8706d1",
-   "geom": "b676d491a332954861ff6f3183715f04",
+   "scene": "006031e8ca5f928092b28ad8e35959d1",
+   "geom": "b7bbbe65c12b053269f29444d0ceb94c",
    "hm": "c73ee3f767b82403d04c7dd139097e0d",
    "flora": null,
    "gameplay": "77375df02ad4f618e02c9bb78f282edc",
    "inst": "893c08c3f6f22efdd7a0bcffc91538ba",
    "packs": [
-    "2860d483fcd519d3b9f92ec0fffb68a5",
-    "71a6c28716e45e45103bbc6d0b4d1af0"
+    "80e449ea6cbefe2cfab4b7cbb3539ea5",
+    "81dc84efec0d139766c282ac484b1cb1",
+    "c15a310981d0b1997503cf258a8d7776",
+    "d0b9164abe7bc11d511913c9202740ba",
+    "d41e82c39a73db0138fa6ad4a5903d23",
+    "e1f075ba049d1dd2486f70ef0849dce6"
    ],
-   "bytes": 17541038,
+   "bytes": 54556737,
    "caps": {
-    "color": 256,
-    "normal": 0,
-    "data": 256,
-    "light": 512,
-    "land": 1024,
+    "color": 1024,
+    "normal": 256,
+    "data": 128,
+    "light": 4096,
+    "land": 4096,
     "tile": 512,
-    "env": 128,
-    "other": 512
+    "env": 1024,
+    "other": 2048
    },
-   "src": "1734c5dce759842a03f372a4b1ca5910"
+   "src": "1cd2784f5e9d4faf9b6de12cbee0e354"
   },
   "02_desert_train_dt": {
    "fp": "d0ac378b4fb63fa3f7a715186a90dc8c",
@@ -19541,28 +19549,33 @@
      280.29
     ]
    },
-   "scene": "108a169c89ef882a272877246b52c88e",
-   "geom": "e850539379bb9aa3e351f6e8a632e2da",
+   "scene": "9f4ddfff5f7d079dc1c2c17e86727148",
+   "geom": "e735b33caea5b76197f1b67a411dcb54",
    "hm": "308abb064708d3748dd4f28318f791a9",
    "flora": "8978ee525705bb20b862d50b6600a282",
    "gameplay": "0de02360c9ce2e161d272885ec5cbb37",
    "inst": "3709fab85643b2522895436020d01f71",
    "packs": [
-    "0792496acf3f46483409454c252b201f",
-    "30090fb285b71f81da1e3fbb691827b8"
+    "14192f1f87de305f34b5977ad3be6b72",
+    "315ab04c11e7a0b9819313374224a153",
+    "7823eb05778ec5664f70dd5186e2fcbf",
+    "962deaeb2105edb929321bd17b1c80f5",
+    "a7cf760fc81dd8f3a8c1bf450bcbf843",
+    "ac7a61b37fd00dd2b9970543c558358c",
+    "ad6d6fea054200e37f35a16609979d56"
    ],
-   "bytes": 15359088,
+   "bytes": 52837980,
    "caps": {
-    "color": 512,
-    "normal": 0,
-    "data": 128,
-    "light": 1024,
-    "land": 1024,
-    "tile": 256,
-    "env": 128,
-    "other": 256
+    "color": 1024,
+    "normal": 512,
+    "data": 256,
+    "light": 4096,
+    "land": 4096,
+    "tile": 512,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "50a1bfe575f9a84f6e23245a2310c399"
+   "src": "8eb70595a2584c9c838477eb2b43cd2e"
   },
   "03_erlenberg_er": {
    "fp": "88503282941b05772a2e5a3d6102caca",
@@ -19603,28 +19616,32 @@
      269.79
     ]
    },
-   "scene": "427cb148205b5f1534537681a1c0e8e9",
-   "geom": "c843693b88c15ea1eb2143cb3d23f246",
+   "scene": "578fcab8b66018d69079f35c4c1ec4e3",
+   "geom": "013f25001115bd3f7b1c0109a9969b2b",
    "hm": "2aa0b11616c9e190110326a1d555d4bc",
    "flora": "7bb5c4f6be775aec45c6f529ccbcdb63",
    "gameplay": "0051fc72d94d5488d2f945a6d59fd1ac",
    "inst": "6dfae3907bd3a9dbfa7feaaa93c5f125",
    "packs": [
-    "15fc34bbe7dbb9c8e98140d8a4f05606",
-    "984b7cc23846704fb948e2bdd76ac5ec"
+    "01091031d2ab2618f8f44f19b0005455",
+    "265a79c67e20dc87dea878e558dbaf9e",
+    "859ad419187dab3a74ad422d9c269a9a",
+    "875ed4c182082f82467e72a97d187420",
+    "a7c823e2dd1ad312d6195d7029feef07",
+    "d08c9ea8b64589f2ba0ef685b2f9198f"
    ],
-   "bytes": 16582403,
+   "bytes": 50110614,
    "caps": {
-    "color": 512,
-    "normal": 0,
-    "data": 128,
-    "light": 512,
-    "land": 1024,
-    "tile": 256,
-    "env": 128,
-    "other": 1024
+    "color": 1024,
+    "normal": 256,
+    "data": 256,
+    "light": 1024,
+    "land": 2048,
+    "tile": 512,
+    "env": 256,
+    "other": 512
    },
-   "src": "03960d852aa5e4d250c28a6d25a1e661"
+   "src": "75c471137abf363449c4ed4b9bf0e9f2"
   },
   "04_medvedkovo_md": {
    "fp": "52a003124300c2b260de873b7011a3d7",
@@ -19665,28 +19682,30 @@
     ],
     "mid": "06cf0acc0ccc402c321ba4779b591c44"
    },
-   "scene": "1f78e3b7cd9649fd6e506544b81dd54c",
-   "geom": "e40f28072f1a6e708fb556a233c48e42",
+   "scene": "55a65fdd92b7b7eb8cdbed6611ad1291",
+   "geom": "d7905096f13b377f44951f8e2838e4d5",
    "hm": "f39c22756603e393cb3cbb3573a286d1",
    "flora": null,
    "gameplay": "99d4249c840143ff1862783bae6d8f36",
    "inst": "bad2b925a2f0e6d16a5dd0c63c8bf668",
    "packs": [
-    "23668020cf661d38fd7d2bf4b2634af2",
-    "dda77bbc0fda51ae686303b5af08074b"
+    "2bf758d18d4065be434eb4451d6b1cff",
+    "533ef36f71cc203658b69fbf02bf9e5a",
+    "5b1dd286fe86a2a1bcc7eaf9bf7ab708",
+    "78497ee197d46e678a7bfbc865c47d39"
    ],
-   "bytes": 15459227,
+   "bytes": 30345136,
    "caps": {
-    "color": 1024,
-    "normal": 0,
-    "data": 256,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "e7c4d1cda995544813ac61374583d9e9"
+   "src": "53087636a86523f5264332c6efa0a295"
   },
   "05_amigosville_am": {
    "fp": "b99cc880d82bd9bba7f90d43cc971b5e",
@@ -19727,28 +19746,30 @@
     ],
     "mid": "b3440a69858a9f356096cb622a7492fe"
    },
-   "scene": "3ef7c093249b2124725d58a5e31ba862",
-   "geom": "d90f3dea42959258fa43fb91de760fe9",
+   "scene": "26aa5fe16f79957a6cbbabe7d024350e",
+   "geom": "096ea0a0b2ea843200ab1059d0b300a1",
    "hm": "53c5fb7faf40d19f2977647cf33f87a6",
    "flora": null,
    "gameplay": "88eb6283c7398e90874f58819b48dfe5",
    "inst": "147e9405bb82c2ef13e752ff17bf6413",
    "packs": [
-    "38169fa81875598452cd2923546f0c9b",
-    "6925fe4fbe90d1e60f156eebc3b5444d"
+    "068bb40c149e651ea62ffb2929acf825",
+    "08285a8afd79df02c84433d95126e3d4",
+    "7bd85a65fb8fa18bc665f561603a7a63",
+    "971990c855e28661791e19aa0c2a37af"
    ],
-   "bytes": 15180622,
+   "bytes": 29209690,
    "caps": {
-    "color": 1024,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "63499396e1ccff640642d9ea28b99997"
+   "src": "6c9d7866959728d07ac6c4b7a74e389c"
   },
   "06_rudniki_rd": {
    "fp": "678ce5151a3ef36d9de272a891fd009f",
@@ -19789,28 +19810,29 @@
      267.3
     ]
    },
-   "scene": "4b3eb8e4360f281368b99f181402e8d0",
-   "geom": "85d4d900b999fbf5125f45f94a3be356",
+   "scene": "77f03f7e29ab17571a72d8f39994c309",
+   "geom": "cd858aa6f4d2eab7db036e890df2f072",
    "hm": "70e826b903d9de77ecd43c56fdb46d03",
    "flora": null,
    "gameplay": "3c9dbfac5ec06938545842cc10b6d1af",
    "inst": "1c1d623a96d160f3d128ec7c195319b9",
    "packs": [
-    "2e9e82eca1e861304712499a82f348c8",
-    "a6d824f4147550da10d64af38e1e648b"
+    "2352ab98fb0dbd75f67a10c546db8d48",
+    "42976520bd95cbb6aaa1f3c5b4fad754",
+    "63a204f42e9b950acba0cbf3a2b4e1c5"
    ],
-   "bytes": 15626918,
+   "bytes": 22542156,
    "caps": {
-    "color": 1024,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "49c5c644606b881a9756227ec075e60a"
+   "src": "1b6a78e465e318b19aa742514a3f209b"
   },
   "06_rudnikiv2_rd": {
    "fp": "5b0df280a92001aa1f6ad9fde9462fb4",
@@ -19851,27 +19873,32 @@
      285.8
     ]
    },
-   "scene": "a12c9b1dd0988612f8b723a84d949170",
-   "geom": "c06a3766ff3fc318e569ba1a832e7c66",
+   "scene": "cf97f124811191b46b3ec77dccecf52e",
+   "geom": "d843488c9d912e41e3729467bbf18136",
    "hm": "c9459cd97fa9d0188fc6b2f82d5a7c57",
    "flora": "fe67401b9033dc1ffae4559d42928d26",
    "gameplay": "807e0c59d3adb679dcefb41050f78475",
    "inst": "68ae6e6a16e5854b09d9d90843cd8a5a",
    "packs": [
-    "5a985a6bb23d8e7f8d441955e03736e3"
+    "512e51ef241929282872839e2a9ed35d",
+    "8e42ec9bb6e34a256fa99a94e04c3c46",
+    "9364b1be38f9784a284f713be147acd7",
+    "d121a8c0a9601562c94ded2d1252e6fb",
+    "d29e9245502d740883c15173324bcfcb",
+    "df7e4bddab0b1862ea189ded90934e26"
    ],
-   "bytes": 12626223,
+   "bytes": 50925177,
    "caps": {
-    "color": 256,
-    "normal": 0,
-    "data": 0,
-    "light": 512,
-    "land": 1024,
-    "tile": 256,
-    "env": 128,
-    "other": 256
+    "color": 1024,
+    "normal": 256,
+    "data": 256,
+    "light": 1024,
+    "land": 2048,
+    "tile": 512,
+    "env": 256,
+    "other": 512
    },
-   "src": "59d055345a8b5ebda1f9bcc114893313"
+   "src": "d19d2d203a3d27cb532cf6943cbfeb26"
   },
   "07_fort_ft": {
    "fp": "ba23881c207c5a2eb58bc56713cb2d50",
@@ -19912,28 +19939,30 @@
     ],
     "mid": "cf2210b625e0bf3f5e797dcbe97a8711"
    },
-   "scene": "540776be5487f1f027be923632a4414f",
-   "geom": "c657987e227f32dfbd1264c275701e86",
+   "scene": "9fcca3c500e50c66ff0babdbad2d33b7",
+   "geom": "af5e80eae05e3527012aeb44009e1683",
    "hm": "65fe4e2eb283c6df1ec95f4a1f7341f2",
    "flora": null,
    "gameplay": "35bdddc9e12432477d59c79d5f14c100",
    "inst": "5e66ae2404185e3a40158f36c58a9de2",
    "packs": [
-    "1ba411102a398c3c617d59704f31009a",
-    "62af56ad4c34c57ef202b2c8a4978fce"
+    "8953fae420fca3d63a4e12b802d7c993",
+    "8ce0147222e66a77042b5756e2e42034",
+    "b088fdc009b9197989b3dd4665a218bb",
+    "f53976c26e37f6f76fbc1e23a619ce47"
    ],
-   "bytes": 15688246,
+   "bytes": 31357166,
    "caps": {
-    "color": 1024,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "36024d253c5ac5973fdc062d27da70c0"
+   "src": "2e9438354765d6960bbe42b3fd1f5363"
   },
   "08_idle_id": {
    "fp": "952c055ccca1d480d659e10bb66fa208",
@@ -19974,28 +20003,33 @@
     ],
     "mid": "a0a09621362b1bd5e0a3f491abaa6ad2"
    },
-   "scene": "115befcead3ab3a63b4491f31e60ca4e",
-   "geom": "0c706c8f66d5d8b6bedccf31ca18870d",
+   "scene": "435e8dad164b5377650bfea1cb183f5c",
+   "geom": "332fb37ab90475163edb1bc66f7f4397",
    "hm": "8eb2df1e7a125638ed98e510958394b9",
    "flora": null,
    "gameplay": "99b1586d257aaf84502227474f06eb77",
    "inst": "cd846abf7fc92a322948b54b371d9851",
    "packs": [
-    "15c2118783750b6f51c93ad4fc1d0291",
-    "9c7c157059e6e8e2295ca6add4891950"
+    "0278cda58610a2dbf6e669ffc8710fbf",
+    "16fa92129ab7eb18d9098e304c70fd82",
+    "46f60faed789fee5b5e133b7dddd556f",
+    "4c5d7e1ee60101856ec925eb0cae2e3d",
+    "5684b32dd641c8ef2357cb39a28d400b",
+    "8bce3157185c07576ed9ea793a5a5ddd",
+    "eec1b90a4fd71d854b004e807897aca3"
    ],
-   "bytes": 16519467,
+   "bytes": 53712611,
    "caps": {
-    "color": 512,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "8959cd4429a54f26b0cf08f57d6910e5"
+   "src": "5683228288dc399512b99c5b2db00e01"
   },
   "09_savanna_sv": {
    "fp": "f97326e0d58786c1647fccfb42354723",
@@ -20036,28 +20070,29 @@
     ],
     "mid": "436937e75cb62f9fbaab8b48e2e0e587"
    },
-   "scene": "8f4ac9c04ed03e81c0f0585aa9fcc0cd",
-   "geom": "e0de6520d2adc1c4deba40227043f72e",
+   "scene": "d660f5e0a6cb57768d9f43e71bfab132",
+   "geom": "d8fb8d01eeb65aee6f0f53591daef923",
    "hm": "d33d047b1603272ecb5e35160eb8c21a",
    "flora": null,
    "gameplay": "dd2346ae0f2052be7e6930a5d76ef8e2",
    "inst": "3236582ef43e756851bdd8a3c5e7c368",
    "packs": [
-    "19eea9ec28c640ec81d22f60c1dceca9",
-    "39117fbbfa50e01c05646afaea781df8"
+    "4f4f83ae5a4d9df71301530516e05c0b",
+    "8ec5bf69bc9580ba7a63792d3b56b94e",
+    "964aea6350d0ee0228f78c155dd59b50"
    ],
-   "bytes": 10202787,
+   "bytes": 25003110,
    "caps": {
-    "color": 1024,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "afe503c8eebda5160974acbc7ef472bd"
+   "src": "973db53e0a23417b1bec3de813e35f0b"
   },
   "11_plant_pn": {
    "fp": "51e980feed17ad3752091f56826368ff",
@@ -20098,28 +20133,32 @@
      285.71
     ]
    },
-   "scene": "656f7ad8238560466490cd1092278275",
-   "geom": "9739802c558fe806b958e3409c844789",
+   "scene": "bec0983909253e2490bc25f2411e8b6d",
+   "geom": "33003e1205a6d596c2e967a25dd5ef2c",
    "hm": "d5305832bd239b1679e74656d754a3d5",
    "flora": null,
    "gameplay": "8bcf9de7402f76d2a71e7462066b7994",
    "inst": "464c3e6d924a31b53171d8d56551c024",
    "packs": [
-    "525e43de61fc664113e5e3daf715aed6",
-    "d285c760b32ec80eb336726f90a62da1"
+    "030443cd6252fa5dc91adb7bbd2f3d4b",
+    "33bdf728e790e61f4307adfebcbe94a6",
+    "70799a6e98614a18d2ea5b263b6f103d",
+    "82be94db005dd3f090b966cf14e093dd",
+    "8a3c2f0ada718524eca5605a7be3f2fc",
+    "8e3321c479b4172ccb7f76ca17c1374a"
    ],
-   "bytes": 14973323,
+   "bytes": 49050724,
    "caps": {
-    "color": 256,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "f28a0886ae5c1e5c3dd192b74ee0fe09"
+   "src": "5eef3b55f1438bd1c03eefd48465fd90"
   },
   "12_malinovka_ma": {
    "fp": "2288693229ef7113ad12103e96262baa",
@@ -20160,28 +20199,30 @@
     ],
     "mid": "105fd525a5e64f11f66ac5e29f8ff34b"
    },
-   "scene": "bfe29344cad2c453c1eef21357a3c998",
-   "geom": "ba1faebc80ff559804b489bb9134b51d",
+   "scene": "62ffb3d0d01e38677e9cffb6fae376bd",
+   "geom": "5132c86b89e6a7beff2e584202f12f6f",
    "hm": "095bc4327fbf5e16883603c847cafc08",
    "flora": null,
    "gameplay": "9c44ea0b1631d76fdb734f039d346385",
    "inst": "cc166fcff1fb2c8f66287570ace9821d",
    "packs": [
-    "20fa6051fe2042111db6a9f98a074ebd",
-    "c73dc5483c3e95dbf4b16f3277b07cf5"
+    "3fed1248acc436e417fe1e6511479a40",
+    "60c88cab61423e2099c5e410976f5d81",
+    "cf1cf4032d636a34df1f1e715ca3d449",
+    "fe2a9754972b39f8d5dba912a1081cd3"
    ],
-   "bytes": 15711923,
+   "bytes": 28985020,
    "caps": {
-    "color": 1024,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "0ccc6de34a135427463f1ed2c44f6131"
+   "src": "133b9c5d2fab89dadb0ef708811ed571"
   },
   "13_pliego_pl": {
    "fp": "0f766618b60326d7afd24cea4be99354",
@@ -20222,28 +20263,33 @@
      273.87
     ]
    },
-   "scene": "c7e41046b90d42479cdf21377b8030ec",
-   "geom": "9b67d944f93b25c4d3fffc886f1405f5",
+   "scene": "216d053050a8aa96ee4e71743e7c2a6b",
+   "geom": "5484b67113af15804aef4013b7d0b541",
    "hm": "d13d568f6a1458b5ee3eaff6a5d09676",
    "flora": "2b0db78f2232221baa6fcdc39d3a96c3",
    "gameplay": "5e55be000e2a4b71e2ea4a8c142fa9e5",
    "inst": "df959a33bff587a803c6f59e990092f0",
    "packs": [
-    "3bc523ef9d3b768eef8dd11b895813f6",
-    "926756258a20b1d64140f9bae513ee44"
+    "17b171402ebcce85e23ba94f332abc51",
+    "51be6503cd61c5f50caebf7351d836a2",
+    "52531e8aec47813c3f15ae0dbf858183",
+    "55250862e310e2bd5b10c2e355fb7e99",
+    "6f0a7d524763e7d3851d50ded8c0c6f6",
+    "80f0173616cfabcf66f169c15082c607",
+    "8ca7bfe891c1c3c9be0c22788a15e15b"
    ],
-   "bytes": 14557729,
+   "bytes": 51213317,
    "caps": {
-    "color": 512,
-    "normal": 0,
-    "data": 128,
-    "light": 1024,
-    "land": 1024,
-    "tile": 256,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 512,
+    "data": 256,
+    "light": 4096,
+    "land": 4096,
+    "tile": 512,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "de3acb66b741d0d58760baeb1f0a7c40"
+   "src": "d1f1b7985f1ee23a2e9f027219425224"
   },
   "14_port_pt": {
    "fp": "cf10bd570a60a04c62b62a416dfad196",
@@ -20284,28 +20330,30 @@
     ],
     "mid": "126d82b2a520eb164c00ce41103b89d5"
    },
-   "scene": "c303807e60401cf3108c987a7344bcb9",
-   "geom": "68e4522ac48af2ea82165893f86061fb",
+   "scene": "20d766d2258e1cfe38372464cb624da6",
+   "geom": "6cba4c63a2740081a3cc3e26fe77013f",
    "hm": "4efc2e2f8a89fa92e26e3459e8bac6be",
    "flora": null,
    "gameplay": "f1a30e222359b53e99e9878bc4a92813",
    "inst": "f0afa5f7a4539fc742f008e2f7b8f415",
    "packs": [
-    "80bc3aee9864a8a0d0fb16726f9bfc72",
-    "e26cf5906cf39da7524a83a5fe343aea"
+    "1fcca02c6db09f4b36f7ffaf88d5dc00",
+    "7d27b1e81c08e4cee27a41724feb9952",
+    "9d0d2d77e86d66cbe6299a3ebcdf5702",
+    "ccb9363bc4b8818e84609665c0c9ad59"
    ],
-   "bytes": 10464534,
+   "bytes": 29784753,
    "caps": {
-    "color": 512,
-    "normal": 0,
-    "data": 256,
-    "light": 1024,
-    "land": 1024,
-    "tile": 512,
-    "env": 128,
-    "other": 256
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "31de2b8951ecab16055a0e49b638f024"
+   "src": "f3a9f5044a03523049a18e0d4a2e5c96"
   },
   "15_lagoon_ln": {
    "fp": "d1b2b41466035f1af1b5abdfdd9ebeec",
@@ -20346,28 +20394,32 @@
      291.2
     ]
    },
-   "scene": "b8bd9127639d95100b95fe8ade25af07",
-   "geom": "7e4900c342db6246574a8d68ea9d8b71",
+   "scene": "8b175725548bbd1fe9b0fe622cac4774",
+   "geom": "ff219fba34646c3a972a9a86a13637f7",
    "hm": "a09b247ddb337c605894ca8e86aaf779",
    "flora": "8d0952c6f7b2a64b07d3820ce5bb3f1e",
    "gameplay": "10bce30f607127fdaff41f49c71232e9",
    "inst": "dc6eb3a55a6752f6906183f030d9f298",
    "packs": [
-    "c8d004b46a9c8c228bd7b8658ab51ec0",
-    "cc7cb2734fca3728f90fa53610cfdabf"
+    "2a813d1ea0912cf7d5060d6d416c78b5",
+    "934fa96f7abafd415c6c21d876a0fb04",
+    "c18e6c4a162bba3c1d4cfd10ee20ef0a",
+    "ecfcc0c3891f31f722e3dda5856be90a",
+    "f292064da788866b033b5500c1fad828",
+    "f7b240f23058411657aa5ae69ee3c4e7"
    ],
-   "bytes": 15572081,
+   "bytes": 52047751,
    "caps": {
-    "color": 512,
-    "normal": 0,
-    "data": 128,
-    "light": 1024,
-    "land": 1024,
-    "tile": 256,
-    "env": 128,
-    "other": 256
+    "color": 1024,
+    "normal": 512,
+    "data": 256,
+    "light": 2048,
+    "land": 4096,
+    "tile": 512,
+    "env": 256,
+    "other": 512
    },
-   "src": "04f637b4857274739df3478f0d4b12af"
+   "src": "1438e90cc06d8114bacc2f852a49fa72"
   },
   "16_holland_hl": {
    "fp": "31fa91de03d96c64844da4e381b4f3c2",
@@ -20408,28 +20460,32 @@
      287.98
     ]
    },
-   "scene": "fa9c8f2d9c659cb953ff29b5db0685e1",
-   "geom": "f330dec02ed7328b93d823db4cb04afd",
+   "scene": "3779b3e461f2cadcba0c65dbd4a8f68f",
+   "geom": "9ada6d2771368a940cd8b40cbcd863b4",
    "hm": "9360e45f50ab1a5537382b5a0c1bd59a",
    "flora": null,
    "gameplay": "3ea0767502308e991c79008734f72897",
    "inst": "3c78bfe6c71c70c5e0dfa7bb18d2bf15",
    "packs": [
-    "2413552bfd623d7180aad10e3143d60d",
-    "3f4a6a93419355d306721dd5c201b655"
+    "5ea1f63d7bde2e04e5d779deb6b5516b",
+    "608f081c4d35eee24a6abf0ba2ba2ba7",
+    "784bfa6222b2c27b638158cad6699ca9",
+    "92f430db4eabe638d45a1e861e931bc8",
+    "c58c5cfe710057592f937529d80cd553",
+    "e20c90b58a57023bbdb25c19695b239f"
    ],
-   "bytes": 15958123,
+   "bytes": 51236586,
    "caps": {
-    "color": 256,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 2048,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "29a1035f02526ade13511901d3e97997"
+   "src": "bb9b79cc9178eb97a649f48f36c39bef"
   },
   "17_karelia_ka": {
    "fp": "01ee41eb5c3c643c3a4d0fb0ee9ea2d2",
@@ -20470,28 +20526,29 @@
     ],
     "mid": "4a3d925fc4dd83318a7efda7cee8c722"
    },
-   "scene": "22a2d5a6a6e2ecaedcd960529ab89a16",
-   "geom": "1458f9382e6ec958f0397a0588dbcfe5",
+   "scene": "f858572cc0933f4e12d84db947769d21",
+   "geom": "2a228b3582cc478399a1104d4b8ffee9",
    "hm": "a226167b7ba916d2941549e990cad8f7",
    "flora": null,
    "gameplay": "efa14440164fe406e75eb6b8cc084557",
    "inst": "0d66d19139767e22090e0ccadecc85cc",
    "packs": [
-    "1596f6fe4320f8a790726f16eb37c7e9",
-    "c1c0a1b2036fea652d67e6dbb2d328e9"
+    "47bc58be7321292bb07fa0601989de8b",
+    "4c0aeddce0d05df5cbdc0fb93cbc8360",
+    "873486573719923b9f0d022792e2e82a"
    ],
-   "bytes": 11934212,
+   "bytes": 21440287,
    "caps": {
-    "color": 1024,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "3b21fb4f65ce0519e63136cc44f9f205"
+   "src": "1ba840883a69340e7000b8e81545e1f8"
   },
   "18_canal_cn": {
    "fp": "69d605843daf4a8ef6faf018b1d298d8",
@@ -20532,27 +20589,30 @@
     ],
     "mid": "7526cbb75958431fae894508ebe099b1"
    },
-   "scene": "4a831779e74fb89ea35d96dd1a8a2fd9",
-   "geom": "ca572ee3f10b782c00771f0ac4a0b4a9",
+   "scene": "e8e7ec8acdcd401131bc0d3a71b38a55",
+   "geom": "85945ab6b423340c138cee9f028659ee",
    "hm": "680e9ca8ed2945d84c661ab3bdd8b821",
    "flora": null,
    "gameplay": "a4d01ec674c760df7d0d74128b802eb3",
    "inst": "aae2f452db59b623b5a9554bc63240b8",
    "packs": [
-    "9fae1087e936196b42b213c76d8a7aa9"
+    "0bfa115e826816a8aa86f75e4bdb4d51",
+    "272990561ada86d72f458c0316b9f5d7",
+    "3193b3d382aa8a752baa5c596b1c921d",
+    "d4ad83d4796d0618f2058ab3efe7af11"
    ],
-   "bytes": 9551711,
+   "bytes": 33567453,
    "caps": {
-    "color": 512,
-    "normal": 0,
-    "data": 256,
-    "light": 1024,
-    "land": 1024,
-    "tile": 512,
-    "env": 128,
-    "other": 256
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "014ce564f446441a6dc861bc64e8bbab"
+   "src": "abc613a66eb61268dce0000f1b87375e"
   },
   "19_himmelsdorf_hm": {
    "fp": "ab5e68e281225a498b86f267d0689f85",
@@ -20593,51 +20653,60 @@
      307.8
     ]
    },
-   "scene": "93de5328dcd8a6ac637e19c055526099",
-   "geom": "18150cd923d4dee0a48419e5ce4c63a8",
+   "scene": "21f8ef4b2bf9d338ce74c5cd66ed30e7",
+   "geom": [
+    "5b0371fa68c64aa87b5e8efeedcd5593",
+    "ea8f95c8d6265293c5a07995632216ae"
+   ],
    "hm": "410203a3c1c6d97c95ec7b3620a1c06b",
    "flora": "0ad81fcd3c4a227752c8471d60779345",
    "gameplay": "21ff2e6479d089ea25a82150b29da76b",
    "inst": "f4a90adbe5fb7cb4d745f5d4f53e390e",
    "packs": [
-    "6faeb9fa4cc91ef8681d8cdbe9f02c64"
+    "1b8bc3e9badff23595b9ba9868b0b9df",
+    "84efc4b68b5071ee83281e838336e382",
+    "aa88eb45b93520b28a72e91d8ac59714",
+    "f3e649ed29515b92f7e9ed95bfa6ee8e"
    ],
-   "bytes": 15719283,
+   "bytes": 53149882,
    "caps": {
-    "color": 128,
-    "normal": 0,
+    "color": 256,
+    "normal": 128,
     "data": 128,
-    "light": 256,
-    "land": 1024,
-    "tile": 256,
-    "env": 128,
+    "light": 1024,
+    "land": 4096,
+    "tile": 512,
+    "env": 1024,
     "other": 512
    },
-   "src": "212f798fb7fc1dc2bc0fee7957b8c376"
+   "src": "de73d83d2cbdf05e87d2ceb832a987fd"
   },
   "20_cybermap_cb": {
-   "scene": "496b1ee7585aeeb3a1dee15921a5b319",
-   "geom": "68627a6369b1b89d896c56e61f68a7b3",
+   "scene": "640890482aafeb17972ea7afce20c39c",
+   "geom": "664b5eab6f3c8b30dea9ef011c5f569f",
    "hm": "294f5143bc9ad38add2a00efb9e3afe5",
    "flora": "0a1499683359bf3bd0865d64acfe7a31",
    "gameplay": "d94c362d096dcc125095b14910b4d07f",
    "inst": "94b01c9ee24e0cea65891ec5ab97c1a9",
    "packs": [
-    "7ad205fbbef3f7a93f412a2edb374fd0",
-    "f3de31ac9fcce2b28cf3f21e3bb494b8"
+    "5c0e2ed7e42e65890799e9a73393efc0",
+    "622341a9e4cfc984a14d03e4c56b2415",
+    "69eab3d1b6648807861dfaa2bb5ce141",
+    "6d473934f223f1ec47f1843bbff5cce0",
+    "d00917c93dba923399505d351aae056d"
    ],
-   "bytes": 13916122,
+   "bytes": 47440374,
    "caps": {
-    "color": 512,
-    "normal": 0,
+    "color": 1024,
+    "normal": 512,
     "data": 256,
-    "light": 1024,
-    "land": 1024,
-    "tile": 256,
-    "env": 128,
-    "other": 1024
+    "light": 4096,
+    "land": 2048,
+    "tile": 512,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "d1d00148b80f2def83e5bcaddb6179f1",
+   "src": "047ae16920ad550eccda9f5b381e34ef",
    "top": {
     "full": "b37dfba04dcffdd05a5d933197324e23",
     "mid": "9aff1d507aa798e312ed9c10403e6656",
@@ -20715,28 +20784,30 @@
     ],
     "mid": "a3c91437718b73fa52824d1e0c45159e"
    },
-   "scene": "4dcbd8b86da2573f9a5cb8d307a3b578",
-   "geom": "d41fe7051af89c1af52d4f0d761d0b76",
+   "scene": "d49f062278a74245dc4826c1ebc8127f",
+   "geom": "3efc6144eaf1a99339252597f9e7b180",
    "hm": "04bbd6ede2504bde0bba3dad6b3b0944",
    "flora": null,
    "gameplay": "0e1400c0258afb6ff45e91aa11380efe",
    "inst": "70fabb46785163e949de8745a85eedab",
    "packs": [
-    "43e9fac425bba237b0b25fa1b88ef8af",
-    "f21729ecf8198de8c7ea7729bfa56faf"
+    "19a38cdc7b049cd2273546349157bce1",
+    "27a0823854a70fd245054e495bf082fc",
+    "4fd2b52356646bee7c3fb58881952acc",
+    "7f729c17044363a4905181a8ef051f43"
    ],
-   "bytes": 15221871,
+   "bytes": 35180991,
    "caps": {
-    "color": 1024,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "b46afb5ee7344a73fa9f4cd25c91b545"
+   "src": "ad0e1f2ab7147669f9cb88a9311a3bba"
   },
   "22_italy_it": {
    "fp": "add87ffabd9ebd0b98bcdb7cd64725fa",
@@ -20777,28 +20848,31 @@
     ],
     "mid": "aed9b1fcec91e25fdf59ba68dc3a068e"
    },
-   "scene": "844f3b9b71239977b2151593e87443c6",
-   "geom": "ee1de863b1e8694786c9aa568e1df5c0",
+   "scene": "972ba02de5a41767350193f6be3aa327",
+   "geom": "c20c61aba65f6fb6e8a7f0bb65a5f9ff",
    "hm": "6b98773f98bd2fd2be4e6e1f514f8d03",
    "flora": null,
    "gameplay": "f38f1a9eceb751178b065f7146851aaa",
    "inst": "cd318e3c6a2cff5ceb711bc9622105ea",
    "packs": [
-    "9951d18cf384834cf985f3f62d4989cd",
-    "b7dea00d41bd68364b469479f739d074"
+    "734e8cef3aa6bb2a1080fb64042efdf1",
+    "874c80933e8aa5251ed5dac6c8725fdc",
+    "a55e27814c616148c15cf9b764def408",
+    "b6d9afb5d1f342f138c9b0384cd14718",
+    "cd341129a560530a31bb63df8eb3583c"
    ],
-   "bytes": 15308018,
+   "bytes": 36572683,
    "caps": {
-    "color": 512,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "628d5c846c35f6a9c4952e0fe840a643"
+   "src": "075e178b83dc3d9a3bc443958567a164"
   },
   "23_karieri_kr": {
    "fp": "6f9f3fa35b4c82f52b4dd4181b304fe8",
@@ -20839,28 +20913,29 @@
     ],
     "mid": "d0b62cf68215fd4aa756fcd0408b8b23"
    },
-   "scene": "de53f1e419e31c108e24f3dbc0715c4a",
-   "geom": "50ac9fa0a25d2af3b9dff3b265acda8c",
+   "scene": "4ca1285187b2be592efb936c47b8d2e7",
+   "geom": "168e42f8e98e536d033bc2fd4b3d63a6",
    "hm": "846a06ddb4352114600e6ebe424d53d7",
    "flora": null,
    "gameplay": "6565d593d057e99cc45e08988600f0be",
    "inst": "19706b68036d393c0c4af1895cbd15f3",
    "packs": [
-    "990fd82ff1722201c48e05f475bb4b69",
-    "e7dcbfa62df1e77e417b224dc0168606"
+    "0a04977df751132b3a0157ca41251fbf",
+    "2cb8c7e0fd0ee61addf5ae25e39ae9bf",
+    "4afbe3f89ce50d7688ab3ceeeff79fc3"
    ],
-   "bytes": 12925731,
+   "bytes": 25621503,
    "caps": {
-    "color": 1024,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "36a75d04684e82a045664c852ef11736"
+   "src": "947b8af27350865ac321cb578ea8d736"
   },
   "24_milibase_mlb": {
    "fp": "976c4bc10fed6a47b4f159457e600efa",
@@ -20901,28 +20976,31 @@
     ],
     "mid": "284c15181fb65f7d78996510ccee31a0"
    },
-   "scene": "423c4bf9c9ae6b7f86240254df9d3f58",
-   "geom": "350f4d3f686e87f281a2c16d8e040c04",
+   "scene": "24d94ad4393c3a8fe0c4e0cf9e86e895",
+   "geom": "68bd6e7215001d391cb10ea00483667d",
    "hm": "8d17f76b41c527eb8e8cb1f97c772637",
    "flora": null,
    "gameplay": "316a9f49d7c026a5ae5af9897f235c04",
    "inst": "397e135aafd01f212f57128f95068865",
    "packs": [
-    "a9c5fac600d0f4d1468b58e5969628d9",
-    "dd5fdcbf1bfbf00617c6659f4deb2a58"
+    "03dd7e67dd8755c0360cfcf30ce41d86",
+    "19f66701020b81e7c56ea40942a44438",
+    "74c5925092cfb6ac2f3590099a785edb",
+    "a321fbf4558a4fcf7a11cea6f2cc4ac3",
+    "e0f90f745c41505abebcf7485eb69c31"
    ],
-   "bytes": 12467175,
+   "bytes": 38960831,
    "caps": {
-    "color": 512,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "9b4d2d480edb823f7131606c8df08c85"
+   "src": "1c57bdcb1eb5f308841793269137fc62"
   },
   "25_canyon_ca": {
    "fp": "aecad456e1b790477300bedf3101c2e7",
@@ -20963,28 +21041,32 @@
     ],
     "mid": "66e0dd85e23acc399b97c2bf8e547edf"
    },
-   "scene": "ca3190ebcd18fefc546321706453729b",
-   "geom": "14fa72898de1cd6fff3cd7668103eb3f",
+   "scene": "d9a3169f330344ea3e2c743423199de5",
+   "geom": "42ef0614e576748cce149800e78931c7",
    "hm": "8228c9acb9d1b5d376747bfea7c2805b",
    "flora": null,
    "gameplay": "53a96a3b770b02d9ccbc483151598589",
    "inst": "2d1d7ca104b421ca30d65cf051aeb85e",
    "packs": [
-    "4653db18c62039502eae3474588f5f1b",
-    "a762055a04efd69cd47377f3081db8ce"
+    "1c28ffa19bcba6864828e7169ce07d41",
+    "3245fa4e8af82909b8c0e6c8a369cf5d",
+    "8282b98af5e03781295cb6aa130b766a",
+    "ea32f688cea82f28fbbd9b05b319836e",
+    "f06ff51581fcf94c1d886f160051e864",
+    "f645fd1828241fd296f2aaacc4598c6b"
    ],
-   "bytes": 12354394,
+   "bytes": 46932018,
    "caps": {
-    "color": 512,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "782eb798c0d02d2f7e7fb5036ca6cd84"
+   "src": "2fc0e5f02fa99ebcd99dffaa6058a7c2"
   },
   "26_holmeisk_hk": {
    "fp": "cf1c1119ab3b54db8f1c37fa3ef33ceb",
@@ -21025,28 +21107,29 @@
     ],
     "mid": "8285f0ca74edc77884aa9b353365c930"
    },
-   "scene": "5e2369f2f84b957976e4cd52c399d83d",
-   "geom": "0035430a5732bd2c5a989112d0c59cee",
+   "scene": "fb5e4221d90f868fb3d01b662346143a",
+   "geom": "2da25ec0134e2320a651ff451eb44fa6",
    "hm": "7453273fd8f81a1c28b6bbfed8e8ed72",
    "flora": null,
    "gameplay": "eea722bdde585c88efb8e297ca883d04",
    "inst": "a5f64acf0c2a39618e82191483ca17d7",
    "packs": [
-    "afee60ddf8674e65d46078089b0784a6",
-    "f5274ee8dbbb28e20060785bab768296"
+    "3186d252247d0f2b5be0d73455b7d55f",
+    "48aa2d56eb03078387837c4367590fde",
+    "5e278824882fb9d009a316a1ff798852"
    ],
-   "bytes": 12021614,
+   "bytes": 21889861,
    "caps": {
-    "color": 1024,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "0ed9dfb6904c57f5116c55a775cbc135"
+   "src": "248b7ed49ac75e9d10d20fac7538a621"
   },
   "28_rock_rc": {
    "fp": "cb2f3103ca5ad380affe3dc55cde008f",
@@ -21087,28 +21170,29 @@
     ],
     "mid": "952fe775d97e7e8a9ec3aa647e0e9ef3"
    },
-   "scene": "5f6790478b0c142f2c7dc4075831f223",
-   "geom": "92346584ea83918d9021b2113c801f5b",
+   "scene": "9bf49495bbf6ac70295311b8f7c1e772",
+   "geom": "928263da742f5343595e8da8fbca8c60",
    "hm": "850423e8c20a58ed5eb5b69b2a53673d",
    "flora": null,
    "gameplay": "d11eb196cc5ca8e66fd146fbaeef2de5",
    "inst": "d222c2228cb0b35fba03f0ba74955955",
    "packs": [
-    "8fd63b6064e181804da4f493669add1f",
-    "b779080d3f6fc94fe9d5aef361188b1b"
+    "cf62e22920fdbbbe997cba8f3a3a88fc",
+    "d4a805607b50d62e9df026eaf17dff2c",
+    "f6c9d5bfc83cc046bc05c32a492c82c2"
    ],
-   "bytes": 13199266,
+   "bytes": 22191409,
    "caps": {
-    "color": 1024,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "c0f066fc92e71b797c6dc66d2f97da4c"
+   "src": "5a411993cc2131f334c7b605a586eda0"
   },
   "29_skit_sk": {
    "fp": "502633c11d41e5e039e9ac097efcd917",
@@ -21149,28 +21233,30 @@
     ],
     "mid": "624fa0f82652f85f63e298399a38e6bf"
    },
-   "scene": "e9d662d24f983f6f1a160d3fcae59846",
-   "geom": "3efae8213ee2a934e7d83cc5c3f1e62b",
+   "scene": "dbb0966f03f129af729bbb32d82b99dd",
+   "geom": "31a07dd73d7e2d1eb5c4ccc4789dff7a",
    "hm": "66e780c4e9e09b746c4bf84f29a2a47c",
    "flora": null,
    "gameplay": "c4ac59f62b1d8cc280e87f5f4014ea8e",
    "inst": "1c0d1869c775a1cb7e1e06a0cecbbe44",
    "packs": [
-    "442e22b25721d82d7d3c05d26ea22ed7",
-    "91907a70dfb4cdd4a260b534a18dbee1"
+    "0c0d7cb8afb03875c29f1ea64bd71e6d",
+    "48f2e4e4295179359a8023c7c43dc95a",
+    "8a35168d7a7e921ed8420750c6a159f0",
+    "ad3acf841bcaf67abd85305196f40768"
    ],
-   "bytes": 15477338,
+   "bytes": 30709044,
    "caps": {
-    "color": 1024,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "2ee21f98dd0b088f5484f89b67efc8b0"
+   "src": "f36f65e32566b79cc5841cf633238df8"
   },
   "30_grossberg_sh": {
    "fp": "17c94434c0a0d056598eba0b5dd39217",
@@ -21211,28 +21297,31 @@
     ],
     "mid": "4ce02cfb024369bb416607a9b88579c6"
    },
-   "scene": "412d2b3c95edc7cb8e1aeb9410ed38df",
-   "geom": "6313177df7c3f32cd18149ea849f1f1d",
+   "scene": "8c2e4a5b6bcb208c92614c5cc28957b9",
+   "geom": "021083a8a47ad448c38a7e7da0eec127",
    "hm": "cb7a453763c1f4e5fa9e888110c17d3d",
    "flora": null,
    "gameplay": "8bf51b3188e8d8d6eec1366c5ef87d46",
    "inst": "e6c3bdc6b3cdf2cb7011fc36dcbef140",
    "packs": [
-    "3cbf1e92164e5e4d8d63fcc2c6615230",
-    "e0974726c01f8d0b8331b7a61538ceca"
+    "0e6943faa2e3424fca9e2af96d85c64f",
+    "219f15c24276ce58133889a6d4ecab49",
+    "9b180fd496ffe4da47bee4649d628568",
+    "d6615ffd0ce6c456de1849cfe559fc3a",
+    "fcacfc04a3dda71b0050f6b7c489fcce"
    ],
-   "bytes": 12719218,
+   "bytes": 35773762,
    "caps": {
-    "color": 512,
-    "normal": 0,
-    "data": 256,
-    "light": 1024,
-    "land": 1024,
-    "tile": 512,
-    "env": 128,
-    "other": 256
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "4d35a6e5a106c6a65bb73527d55f1d1d"
+   "src": "33c5c59e50762e0614f9584e24eb737b"
   },
   "31_lumber_lm": {
    "fp": "c7655fa44447595a4618d10ff40f84a8",
@@ -21273,28 +21362,32 @@
      273.47
     ]
    },
-   "scene": "88e749a11617482486e409d92c83d13b",
-   "geom": "47bd7ef6526bd2105ef0c90de2b38345",
+   "scene": "08ff10b722661d16b465c8d34afc2de6",
+   "geom": "24e94da22d9a61aab5f28dcc5d54587a",
    "hm": "4afe77b2cfff0c5545f2fb7dbce23a14",
    "flora": "f1e92303a36aac90cb33c4eb2ce1000b",
    "gameplay": "4b2588afab3365dada78af49fdcc8037",
    "inst": "9b521ead326f3dd656ac40710613cc55",
    "packs": [
-    "545b72d9c492af149c604ca42004107e",
-    "90a82d33350a1166382ecbe8efafcfee"
+    "604fe0e5737b770642b674d708492be1",
+    "721962b526f4b2c316f8557ac44346aa",
+    "a5737640cbd0a9e3a42e7f82fbf7cb6b",
+    "c331f24842ec2c164fbe19cdce83c30f",
+    "cb66c41d28490705d65df3a3d45aaaa1",
+    "de0654437498f9550a37f338d1124b38"
    ],
-   "bytes": 16151897,
+   "bytes": 54512785,
    "caps": {
-    "color": 256,
-    "normal": 0,
+    "color": 1024,
+    "normal": 256,
     "data": 128,
-    "light": 512,
-    "land": 1024,
+    "light": 1024,
+    "land": 4096,
     "tile": 512,
-    "env": 128,
-    "other": 1024
+    "env": 1024,
+    "other": 2048
    },
-   "src": "5e3e4834d97190681e088b84af14f47f"
+   "src": "6cc40713009fa52e0473a7b7ac677dd0"
   },
   "32_faust_fa_night": {
    "fp": "583752a5d4c110ef24a917d311b63baf",
@@ -21335,28 +21428,29 @@
     ],
     "mid": "2613a58fee0076cabfc97d900598a802"
    },
-   "scene": "8f33d14a73f4620cad1bfe06414b0cb2",
-   "geom": "89b9fc0ecab22a9f8b3873ab1ece3a57",
+   "scene": "c64f0831dab84c86dc7587cb50b0228f",
+   "geom": "9635819e5f5fd17f022f5492bd5e1893",
    "hm": "10c573e4321063aa925d5eee40a9e761",
    "flora": null,
    "gameplay": "20a165b6b1a52bcdf20c7a62a06e1d2f",
    "inst": "912962b5f6c987ffd14dda49917ac8fb",
    "packs": [
-    "1947f1d007e02d867d680bb1d5ece6ff",
-    "b3b886fc746866b9a868af8e37a77fda"
+    "3040f97ab00eb709759f10a53a7695bd",
+    "b15f029d998f3b65ca1d0e6b5d7bc433",
+    "b7f7daec66af5a70c484cfc08c51cf9c"
    ],
-   "bytes": 12641293,
+   "bytes": 22282473,
    "caps": {
-    "color": 1024,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "5c147a8849a51364f6bf60ca93cd8c5c"
+   "src": "604a866b2fbe202dfc2f3ba68be721a5"
   },
   "33_neptune_nt": {
    "fp": "d079d46a9fa5923d5a284348db13d5cc",
@@ -21397,27 +21491,31 @@
      308.99
     ]
    },
-   "scene": "414d84278dc751cc3a85fd4baa4d82b3",
-   "geom": "508dc96345a9a23f214674fdd0931b21",
+   "scene": "e79beab45ca4a8f938460d749c4da94e",
+   "geom": "11b7285de561c36b8876c8fca272d7aa",
    "hm": "bbc000149adb484f9f0307351aa1a58c",
    "flora": "17c3b0a0689f6f74b44122ab43bb78d7",
    "gameplay": "6a40f4051de1851d04c0214b0b123d70",
    "inst": "7b27f752591d0ffb904e0dd1bd5cde90",
    "packs": [
-    "fc1b5bb9ad1f4305b5c070f098a90359"
+    "02f715c81f81d8fc70423ef0077ce861",
+    "4604888920496205a151f0bc8156c286",
+    "73a45a0334aff899a4e20a51c65c58d8",
+    "b68802c9babb9ada5f17219d0df2002f",
+    "d9216948252105d2a4ff7c5002c18f1d"
    ],
-   "bytes": 15617003,
+   "bytes": 50563148,
    "caps": {
-    "color": 256,
-    "normal": 0,
-    "data": 0,
-    "light": 128,
-    "land": 1024,
-    "tile": 128,
-    "env": 128,
-    "other": 1024
+    "color": 512,
+    "normal": 256,
+    "data": 256,
+    "light": 1024,
+    "land": 2048,
+    "tile": 512,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "7b629bc8a2400ed0bf1e2c41a6dd3fdb"
+   "src": "1cf2c34c11f58194a3829c5daa0d3ba9"
   },
   "34_forgecity_fc": {
    "fp": "e05625673dcc38f41d81c040e28b4c77",
@@ -21458,28 +21556,29 @@
     ],
     "mid": "f16c72d901d6957217826049d449ff12"
    },
-   "scene": "1735422e47e35e61e3f4cdb72c4d1b46",
-   "geom": "1320081db90ef06d5fd497daeb961fd6",
+   "scene": "710d33f21f787b15e132243d1bbd26bb",
+   "geom": "b2bd9fb19d71fc71f724b0ba21493d72",
    "hm": "349b15b1e241447910c5f56ef6264552",
    "flora": null,
    "gameplay": "f5b3057b49067014c73bde53c32f4ad8",
    "inst": "638c7f5603e33f1dc278c18910597bd5",
    "packs": [
-    "19a268c96534fc78a8873e8b10d0f8bc",
-    "47ecfcabb9879100ddf36ba183a0fb84"
+    "1bd27f931503cf06d2068160e5872761",
+    "a00493d9a722587768df112ed8884d5a",
+    "bd944ad2afff0a5b82ba09e60070ea9e"
    ],
-   "bytes": 15646357,
+   "bytes": 26243091,
    "caps": {
-    "color": 1024,
-    "normal": 0,
-    "data": 256,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "38ff2a2de00ade4331ad35a12526734a"
+   "src": "b71e7fd0abf41ae1bd49c530e6eac2ef"
   },
   "35_rift_rt": {
    "fp": "13a83bf1c82ade26e476edf5e14ad788",
@@ -21520,28 +21619,31 @@
     ],
     "mid": "251c12d1abbef8209af651a536537a5e"
    },
-   "scene": "e600b3a43143bfcb926e95180079416f",
-   "geom": "b2fe331145e68a9facddf80248a0d30d",
+   "scene": "d6a150e807544ad28ee4ff8f291b0b51",
+   "geom": "2e6a94e142f1924a2fb40329d5a4d2d2",
    "hm": "cacc1da51299ceb565e4bb14a730114b",
    "flora": null,
    "gameplay": "93b1c34b5f34af7a43ef394e3fe44b56",
    "inst": "2ee385e8e7d0472e9faec4e5a02f89b5",
    "packs": [
-    "745b18390656ff95348a15e08c92c0b6",
-    "a8123934c134c36820183beb4e8cfd87"
+    "67edf74195fee1d152c54c7182056cc0",
+    "92f430db4eabe638d45a1e861e931bc8",
+    "94030b23cda9374a398e51dd1e2b37a1",
+    "c1eb2d0f0e921eed60d0964d13b6bffb",
+    "c6364279b02b2b417b8007d3177d699c"
    ],
-   "bytes": 15577020,
+   "bytes": 34493061,
    "caps": {
-    "color": 512,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "8af9e419d16a631578bbec3ff656edd9"
+   "src": "d09d514eaaf4b90c379d8fe79bdb116f"
   },
   "40_moon_mn": {
    "fp": "933f2a34af64f87a14010a0e89a4dc89",
@@ -21582,28 +21684,29 @@
     ],
     "mid": "25bc4ef11f5038e193dfee1be2256555"
    },
-   "scene": "1149ffa03b4b25b4d08a05d46a76d4a1",
-   "geom": "87226a04dba56529338752fd100226bc",
+   "scene": "dc966b8ef7ab9db8021b0e695cd1a057",
+   "geom": "b3a7982926bffeac0f3f613f8e74b637",
    "hm": "6cc0081ec9dfeb6d0bb714b37481a9b6",
    "flora": null,
    "gameplay": "54d935590e4b2b1d9b4028422c0b877e",
    "inst": "3c4213b0f218b8556c138de3b98e3d27",
    "packs": [
-    "53d23b74400d2fcc9fbc4a97bd9468ea",
-    "f3d80b35b8a8c875e2d08c1359c40632"
+    "7cc2aa1e9a62ef5f4fe26f655ab31e12",
+    "b8a98f3d84cdc2477d42046966929dde",
+    "fa0ff0c46ff81e68b071d9284a7da94f"
    ],
-   "bytes": 12006462,
+   "bytes": 20238032,
    "caps": {
-    "color": 1024,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "f85fdf5094da375a8e48986809325153"
+   "src": "33ed05b92d33433895b3dfd40c1d00c8"
   },
   "41_iceworld_ic": {
    "fp": "31d90ffa0a31242b43e3e180e50be41f",
@@ -21644,28 +21747,30 @@
     ],
     "mid": "a082c10e6fb4f3ec08caad492b62b91b"
    },
-   "scene": "64f4918973178c7db7d37e5b71ac499d",
-   "geom": "6182eafa4a7d20ded92872f6eae68d75",
+   "scene": "4efbfabe184d8ced10da03602f9ffd02",
+   "geom": "d3cc8761f12a1bc9d9271ef45fed71d2",
    "hm": "9d41bf0adc58f5c0d46dcf1b53631553",
    "flora": null,
    "gameplay": "51a72b7ee088540208eb1656133b794f",
    "inst": "f2ec148ee5993890588a11e819d86fbb",
    "packs": [
-    "5d052940b79fe525c37a959bdce1b778",
-    "c747275c332293078a88c6555dbb63ac"
+    "31ed3ec3d6539b2025c5aa72b5cf5c7b",
+    "4973ecbe6f394137f2705aaa97323143",
+    "4e0879f64257c8c0a8cbf42d4428dd4a",
+    "dfb77ee693773585133f14baa023301c"
    ],
-   "bytes": 12165762,
+   "bytes": 26759625,
    "caps": {
-    "color": 1024,
-    "normal": 0,
-    "data": 512,
-    "light": 1024,
-    "land": 1024,
-    "tile": 1024,
-    "env": 128,
-    "other": 1024
+    "color": 4096,
+    "normal": 2048,
+    "data": 2048,
+    "light": 4096,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
+    "other": 2048
    },
-   "src": "94e8f3d59e87f5dfbbadd859a50d6ad9"
+   "src": "80d0177427300c2b8a72c4faf898b0f6"
   },
   "42_glacier_br": {
    "fp": "e48a860eec1a798e60b9dc2eb56e2994",
@@ -21706,28 +21811,31 @@
      540
     ]
    },
-   "scene": "80e84679db570282a1c4a2e29467025c",
-   "geom": "d06e2ca96c6d29ba5b7c5f142a838ad3",
+   "scene": "79730478e831d16c3fb99a0f8a65932a",
+   "geom": "07a6d07187ead9a3e87f194b0b05f62d",
    "hm": "15c106c07e7ec36d591470b076135972",
    "flora": null,
    "gameplay": "f56df0b7652c22377ce28d4d4029863e",
    "inst": "faaed1a97660fcc7cb72263165446aaa",
    "packs": [
-    "12342468652779667dd98afd7115d3a8",
-    "14286499179df8bc3c474f13b9051316"
+    "1ae96bc8e78c82d7a7831539b916a7ed",
+    "5fc7f2d647c6628e93403ca1a11a311c",
+    "8de5a4672ec1fafc5fbcd079ee806d7b",
+    "ec39bfb0a8215a53a89184ebfca0ed84",
+    "feccd6e804810ad71ebaec46e2791367"
    ],
-   "bytes": 15689637,
+   "bytes": 53643803,
    "caps": {
-    "color": 256,
-    "normal": 0,
-    "data": 128,
-    "light": 512,
-    "land": 1024,
-    "tile": 256,
-    "env": 128,
-    "other": 512
+    "color": 512,
+    "normal": 512,
+    "data": 256,
+    "light": 1024,
+    "land": 2048,
+    "tile": 512,
+    "env": 1024,
+    "other": 1024
    },
-   "src": "1fb5df8798a2d4e5617615998d04e061"
+   "src": "18cc2290b384049e9903599105142a60"
   },
   "42_glacier_gl": {
    "fp": "23a55ba0aca35ea9a46abf8e91765fe6",
@@ -21768,31 +21876,35 @@
      270
     ]
    },
-   "scene": "94e92410f536b2fd0f09b782d470687c",
-   "geom": "0a03cdbe557b70eb34cfffc0ed0a32ad",
+   "scene": "87c926f4a5b2640467cbdc3629ba7850",
+   "geom": "83d9f89c4f42d7d3bace00c3f80c9c55",
    "hm": "941cfadaa892c74827328743468c7b98",
    "flora": null,
    "gameplay": "af1fa237e6b4186d6390f00253a8ab1c",
    "inst": "8bbbbe10b78fc06bfad6767180ab611f",
    "packs": [
-    "199dae5e4a1d6cc3f9d5a761d921e65b",
-    "c768e34192b3040326a31bd239451e32"
+    "08b2f42a4f7431b2e1473946c61d78b8",
+    "46878dd828838fcbb5a5c4684f0e579d",
+    "85068182d7833ed66f3e89a69e91fa96",
+    "8a96c8d1c360d2f65bdd62b508f7551e",
+    "9f5051aadd0c0ca588fbf9f7eec9e5fa",
+    "b0cb18e0410ed80d856ddd4da75774ce"
    ],
-   "bytes": 15550521,
+   "bytes": 53390873,
    "caps": {
-    "color": 512,
-    "normal": 0,
-    "data": 128,
-    "light": 512,
-    "land": 1024,
-    "tile": 512,
-    "env": 128,
+    "color": 1024,
+    "normal": 512,
+    "data": 256,
+    "light": 1024,
+    "land": 4096,
+    "tile": 2048,
+    "env": 1024,
     "other": 512
    },
-   "src": "bf9c28754b8a7e17e68fdd1f2ade2756"
+   "src": "12aa2e1c60961b6519179f039cc654b0"
   }
  },
  "gz": true,
  "lite": true,
- "tier": "mobile"
+ "tier": "web"
 }
